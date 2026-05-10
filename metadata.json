@@ -1,0 +1,10 @@
+{
+  "name": "The Cake Stop",
+  "description": "Artisanal bakery website featuring online cake ordering, baking workshops, and AI-powered creator tools for social media. Includes localized digital marketing strategies and community engagement features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Gemini AI Integration",
+    "Online Ordering UI",
+    "Creative Marketing Tools"
+  ]
+}

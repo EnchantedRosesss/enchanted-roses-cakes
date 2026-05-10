@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bakery-cream: #FAF8F6;
+  --color-bakery-pink: #F43F5E;
+  --color-bakery-yellow: #FDE68A;
+  --color-bakery-mint: #4ADE80;
+  --color-bakery-dark: #4C0519;
+  --color-bakery-accent: #1A535C;
+}
+
+@layer base {
+  body {
+    @apply bg-bakery-cream text-bakery-dark font-sans selection:bg-bakery-pink selection:text-white;
+    background-image: radial-gradient(#4C051910 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif font-black tracking-tight;
+  }
+}
+
+@layer components {
+  .retro-card {
+    @apply bg-white border-2 border-bakery-dark rounded-[2rem] overflow-hidden transition-all duration-300;
+    box-shadow: 6px 6px 0px #4C0519;
+  }
+
+  .retro-card:hover {
+    @apply -translate-x-1 -translate-y-1;
+    box-shadow: 10px 10px 0px #4C0519;
+  }
+
+  .btn-retro {
+    @apply bg-bakery-pink text-white px-8 py-3 rounded-2xl font-black border-2 border-bakery-dark transition-all active:translate-y-1 active:shadow-none;
+    box-shadow: 4px 4px 0px #4C0519;
+  }
+
+  .btn-retro-secondary {
+    @apply bg-bakery-mint text-bakery-dark px-8 py-3 rounded-2xl font-black border-2 border-bakery-dark transition-all active:translate-y-1 active:shadow-none;
+    box-shadow: 4px 4px 0px #4C0519;
+  }
+
+  .btn-retro-yellow {
+    @apply bg-bakery-yellow text-bakery-dark px-8 py-3 rounded-2xl font-black border-2 border-bakery-dark transition-all active:translate-y-1 active:shadow-none;
+    box-shadow: 4px 4px 0px #4C0519;
+  }
+}
